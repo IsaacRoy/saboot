@@ -1,0 +1,331 @@
+{
+ "trainedOn": 24000,
+ "orders": 12000,
+ "disputes": 120,
+ "asked": 4107,
+ "precision": 0.013391770148526905,
+ "recall": 0.4583333333333333,
+ "moneyRecall": 0.7285613811812381,
+ "falseAlarms": 4052,
+ "falseAlarmCost": 10.437714955577462,
+ "blockedGoodOrderCost": 2040.0862537018756,
+ "policies": [
+  {
+   "id": "nothing",
+   "name": "Do nothing",
+   "cost": 539950
+  },
+  {
+   "id": "saboot",
+   "name": "Saboot",
+   "cost": 451017
+  },
+  {
+   "id": "otp",
+   "name": "Code on every order",
+   "cost": 490517
+  },
+  {
+   "id": "openbox",
+   "name": "Open-box on every order",
+   "cost": 924317
+  },
+  {
+   "id": "block",
+   "name": "Refuse the riskiest 0.1%",
+   "cost": 546790
+  }
+ ],
+ "saved": 88933,
+ "savedRange": [
+  51501,
+  129025
+ ],
+ "curve": [
+  {
+   "reality": 0,
+   "saved": -42878
+  },
+  {
+   "reality": 0.1,
+   "saved": -29697
+  },
+  {
+   "reality": 0.2,
+   "saved": -16516
+  },
+  {
+   "reality": 0.3,
+   "saved": -3335
+  },
+  {
+   "reality": 0.4,
+   "saved": 9846
+  },
+  {
+   "reality": 0.5,
+   "saved": 23028
+  },
+  {
+   "reality": 0.6,
+   "saved": 36209
+  },
+  {
+   "reality": 0.7,
+   "saved": 49390
+  },
+  {
+   "reality": 0.8,
+   "saved": 62571
+  },
+  {
+   "reality": 0.9,
+   "saved": 75752
+  },
+  {
+   "reality": 1,
+   "saved": 88933
+  },
+  {
+   "reality": 1.1,
+   "saved": 102114
+  },
+  {
+   "reality": 1.2,
+   "saved": 115295
+  },
+  {
+   "reality": 1.3,
+   "saved": 128476
+  },
+  {
+   "reality": 1.4,
+   "saved": 141657
+  },
+  {
+   "reality": 1.5,
+   "saved": 152366
+  }
+ ],
+ "breakEven": 0.3253015704423033,
+ "mix": [
+  {
+   "proof": "confirm",
+   "orders": 1756
+  },
+  {
+   "proof": "video",
+   "orders": 1886
+  },
+  {
+   "proof": "otp",
+   "orders": 1420
+  },
+  {
+   "proof": "openbox",
+   "orders": 0
+  }
+ ],
+ "shops": [
+  {
+   "seed": 5000,
+   "orders": 12000,
+   "disputeScale": 0.42,
+   "priceScale": 0.58,
+   "cardShare": 0.49,
+   "disputeRate": 0.004833333333333334,
+   "saboot": 31009,
+   "otp": -46327
+  },
+  {
+   "seed": 5001,
+   "orders": 12000,
+   "disputeScale": 1.38,
+   "priceScale": 1.18,
+   "cardShare": 0.26,
+   "disputeRate": 0.0165,
+   "saboot": 351048,
+   "otp": 305504
+  },
+  {
+   "seed": 5002,
+   "orders": 12000,
+   "disputeScale": 1.05,
+   "priceScale": 0.81,
+   "cardShare": 0.32,
+   "disputeRate": 0.011666666666666667,
+   "saboot": 92171,
+   "otp": 94865
+  },
+  {
+   "seed": 5003,
+   "orders": 12000,
+   "disputeScale": 1.42,
+   "priceScale": 0.84,
+   "cardShare": 0.16,
+   "disputeRate": 0.012916666666666667,
+   "saboot": 130320,
+   "otp": 95393
+  },
+  {
+   "seed": 5004,
+   "orders": 12000,
+   "disputeScale": 1.47,
+   "priceScale": 1.17,
+   "cardShare": 0.18,
+   "disputeRate": 0.015416666666666667,
+   "saboot": 230479,
+   "otp": 223830
+  },
+  {
+   "seed": 5005,
+   "orders": 12000,
+   "disputeScale": 0.92,
+   "priceScale": 0.88,
+   "cardShare": 0.31,
+   "disputeRate": 0.00975,
+   "saboot": 104317,
+   "otp": 48744
+  },
+  {
+   "seed": 5006,
+   "orders": 12000,
+   "disputeScale": 0.81,
+   "priceScale": 1.77,
+   "cardShare": 0.2,
+   "disputeRate": 0.009833333333333333,
+   "saboot": 153399,
+   "otp": 66452
+  },
+  {
+   "seed": 5007,
+   "orders": 12000,
+   "disputeScale": 1.63,
+   "priceScale": 0.75,
+   "cardShare": 0.16,
+   "disputeRate": 0.014583333333333334,
+   "saboot": 102244,
+   "otp": 110734
+  },
+  {
+   "seed": 5008,
+   "orders": 12000,
+   "disputeScale": 0.62,
+   "priceScale": 0.88,
+   "cardShare": 0.32,
+   "disputeRate": 0.00775,
+   "saboot": 84062,
+   "otp": 15372
+  },
+  {
+   "seed": 5009,
+   "orders": 12000,
+   "disputeScale": 1.47,
+   "priceScale": 0.6,
+   "cardShare": 0.47,
+   "disputeRate": 0.017583333333333333,
+   "saboot": 140398,
+   "otp": 111257
+  },
+  {
+   "seed": 5010,
+   "orders": 12000,
+   "disputeScale": 1.18,
+   "priceScale": 1.31,
+   "cardShare": 0.37,
+   "disputeRate": 0.0145,
+   "saboot": 321554,
+   "otp": 269167
+  },
+  {
+   "seed": 5011,
+   "orders": 12000,
+   "disputeScale": 1.75,
+   "priceScale": 1.31,
+   "cardShare": 0.47,
+   "disputeRate": 0.02475,
+   "saboot": 504381,
+   "otp": 462594
+  },
+  {
+   "seed": 5012,
+   "orders": 12000,
+   "disputeScale": 1.56,
+   "priceScale": 0.55,
+   "cardShare": 0.17,
+   "disputeRate": 0.015,
+   "saboot": 70726,
+   "otp": 86499
+  },
+  {
+   "seed": 5013,
+   "orders": 12000,
+   "disputeScale": 0.9,
+   "priceScale": 1.05,
+   "cardShare": 0.11,
+   "disputeRate": 0.01,
+   "saboot": 89064,
+   "otp": 54215
+  },
+  {
+   "seed": 5014,
+   "orders": 12000,
+   "disputeScale": 0.52,
+   "priceScale": 1.5,
+   "cardShare": 0.25,
+   "disputeRate": 0.0065,
+   "saboot": 87217,
+   "otp": 36730
+  },
+  {
+   "seed": 5015,
+   "orders": 12000,
+   "disputeScale": 1,
+   "priceScale": 1.11,
+   "cardShare": 0.48,
+   "disputeRate": 0.014833333333333334,
+   "saboot": 255754,
+   "otp": 144329
+  },
+  {
+   "seed": 5016,
+   "orders": 12000,
+   "disputeScale": 1.38,
+   "priceScale": 1.39,
+   "cardShare": 0.23,
+   "disputeRate": 0.01475,
+   "saboot": 178912,
+   "otp": 276223
+  },
+  {
+   "seed": 5017,
+   "orders": 12000,
+   "disputeScale": 0.9,
+   "priceScale": 0.68,
+   "cardShare": 0.15,
+   "disputeRate": 0.008666666666666666,
+   "saboot": 26899,
+   "otp": 13601
+  },
+  {
+   "seed": 5018,
+   "orders": 12000,
+   "disputeScale": 1.68,
+   "priceScale": 0.92,
+   "cardShare": 0.18,
+   "disputeRate": 0.01675,
+   "saboot": 187459,
+   "otp": 141367
+  },
+  {
+   "seed": 5019,
+   "orders": 12000,
+   "disputeScale": 1.29,
+   "priceScale": 0.94,
+   "cardShare": 0.12,
+   "disputeRate": 0.013083333333333334,
+   "saboot": 139396,
+   "otp": 133830
+  }
+ ]
+}

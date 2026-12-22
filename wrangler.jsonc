@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "saboot",
+  "compatibility_date": "2026-12-22",
+  // Next.js requests, the queue consumer, the cron job and the Durable Object all live here.
+  "main": "worker/index.ts",
+  "assets": {
+    "directory": "dist/client",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": ["/*", "!/_next/static/*", "!/*/_next/static/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "saboot", "database_id": "6ad9c19d-10a9-4db4-bcb8-a032ac6ff635", "migrations_dir": "migrations" }
+  ],
+  "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "Ledger" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Ledger"] }],
+  "queues": {
+    "producers": [{ "binding": "DISPUTE_EVENTS", "queue": "saboot-dispute-events" }],
+    "consumers": [
+      { "queue": "saboot-dispute-events", "max_batch_size": 5, "max_batch_timeout": 1, "max_retries": 5, "retry_delay": 20, "dead_letter_queue": "saboot-dispute-events-failed" },
+      { "queue": "saboot-dispute-events-failed", "max_batch_size": 10, "max_batch_timeout": 5 }
+    ]
+  },
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name": "LIMIT_START", "namespace_id": "7101", "simple": { "limit": 5, "period": 60 } },
+    { "name": "LIMIT_API", "namespace_id": "7102", "simple": { "limit": 60, "period": 60 } }
+  ],
+  // 02:30 UTC is 08:00 in India, before the shop opens.
+  "triggers": { "crons": ["30 2 * * *"] },
+  "observability": { "enabled": true, "traces": { "enabled": true } }
+}

@@ -1,0 +1,13 @@
+node_modules
+.env*
+.next
+next-env.d.ts
+/dist/
+.vinext/
+.wrangler/
+
+# Local secrets and generated files
+.dev.vars*
+*.tsbuildinfo
+.DS_Store
+/output/

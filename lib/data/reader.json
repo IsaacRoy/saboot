@@ -1,0 +1,20 @@
+{
+ "messages": 48,
+ "readers": [
+  {
+   "name": "Rules only",
+   "precision": 0.7647058823529411,
+   "recall": 0.38235294117647056
+  },
+  {
+   "name": "AI, with quotes checked",
+   "precision": 1,
+   "recall": 0.8529411764705882
+  },
+  {
+   "name": "Both together",
+   "precision": 0.8823529411764706,
+   "recall": 0.8823529411764706
+  }
+ ]
+}

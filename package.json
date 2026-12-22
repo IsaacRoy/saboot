@@ -1,0 +1,44 @@
+{
+  "name": "saboot",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.9.0",
+  "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^5.3.1",
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "@vinext/cloudflare": "^1.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-server-dom-webpack": "^19.3.1",
+    "vinext": "^1.4.9"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.176.2"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "wrangler dev --config dist/server/wrangler.json",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node scripts/e2e.ts",
+    "evaluate": "node scripts/evaluate.ts",
+    "evaluate:reader": "node scripts/evaluate-reader.ts",
+    "db:local": "wrangler d1 migrations apply saboot --local",
+    "db:remote": "wrangler d1 migrations apply saboot --remote",
+    "deploy": "npm run build && wrangler deploy --config dist/server/wrangler.json"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
