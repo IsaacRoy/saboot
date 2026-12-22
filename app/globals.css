@@ -187,3 +187,15 @@ th { font-weight: 560; color: var(--soft); }
   .slip { animation: print 0.38s cubic-bezier(0.2, 0.8, 0.2, 1); }
   @keyframes print { from { translate: 0 -14px; opacity: 0.4; } }
 }
+
+/* The pitch film */
+.film { min-height: 100dvh; background: var(--blue); color: #fff; padding: 22px max(20px, calc((100vw - min(1180px, 128dvh)) / 2)) 48px; }
+.film header, .film nav { display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+.film .btn { color: var(--ink); border-color: #fff; }
+.film h1 { margin: 26px 0 18px; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; background: var(--blue-deep); box-shadow: 0 30px 80px -30px rgb(0 0 0 / 0.6); }
+.chapters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 16px; }
+.chapters button { min-height: 40px; border: 1px solid #5463c4; background: none; color: #fff; border-radius: 99px; padding: 5px 12px; font-size: 16px; cursor: pointer; }
+.chapters button:hover { background: var(--blue-deep); border-color: #fff; }
+.chapters b { font-weight: 600; color: #c6cdf5; margin-right: 5px; }
+.film .small { color: #c6cdf5; }

@@ -6,6 +6,8 @@ Shops lose chargebacks because nobody kept proof on the day the parcel left. Sab
 
 **Live demo:** https://saboot.isaacroy000.workers.dev (press "Open the demo shop"; no sign-up)
 
+**Pitch film (4:40):** https://saboot.isaacroy000.workers.dev/pitch
+
 ![Orders that need proof before they ship](docs/images/orders.png)
 
 ## What it does

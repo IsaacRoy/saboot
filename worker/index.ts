@@ -1,4 +1,5 @@
 import handler from "vinext/server/fetch-handler";
+import { serveVideo } from "../lib/server/range.ts";
 import { daily, giveUp, processEvent, type Job } from "../lib/server/events.ts";
 
 export { Ledger } from "../lib/server/ledger.ts";
@@ -14,7 +15,7 @@ const SECURITY = {
 
 export default {
   async fetch(request, env, ctx) {
-    const res = await handler.fetch(request, env, ctx);
+    const res = new URL(request.url).pathname === "/pitch.mp4" ? await serveVideo(request, env.ASSETS) : await handler.fetch(request, env, ctx);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SECURITY)) out.headers.set(k, v);
     return out;
